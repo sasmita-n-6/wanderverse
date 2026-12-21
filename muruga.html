@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>WANDERVERSE</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #eaf8f8;
+}
+
+header {
+    background-color: #006d77;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background-color: #023e4a;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+}
+
+section {
+    text-align: center;
+    padding: 25px;
+}
+
+h2 {
+    color: #006d77;
+}
+
+.card {
+    background-color: white;
+    display: inline-block;
+    width: 230px;
+    margin: 12px;
+    padding: 12px;
+    border-radius: 10px;
+    vertical-align: top;
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+button {
+    background-color: #006d77;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input {
+    padding: 10px;
+    margin: 8px;
+}
+
+footer {
+    background-color: #023e4a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌍 WANDERVERSE</h1>
+    <h3>Explore the World, Experience the Journey!</h3>
+</header>
+
+<nav>
+    <a href="#guide">Tourist Guide</a>
+    <a href="#travel">Travelism</a>
+    <a href="#flight">Flights</a>
+    <a href="#food">Food</a>
+    <a href="#spots">Best Spots</a>
+</nav>
+
+<section id="guide">
+    <h2>🧭 TOURIST GUIDE</h2>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=500">
+        <h3>India</h3>
+        <p>Explore beautiful places and Indian culture.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=500">
+        <h3>Japan</h3>
+        <p>Discover temples and Japanese culture.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=500">
+        <h3>Switzerland</h3>
+        <p>Enjoy beautiful mountains and nature.</p>
+    </div>
+</section>
+
+<section id="travel">
+    <h2>🌎 REAL WORLD TRAVELISM</h2>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?w=500">
+        <h3>Adventure</h3>
+        <p>Enjoy trekking and mountain climbing.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=500">
+        <h3>Nature</h3>
+        <p>Explore forests, lakes and waterfalls.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500">
+        <h3>Beaches</h3>
+        <p>Relax and enjoy beautiful beaches.</p>
+    </div>
+</section>
+
+<section id="flight">
+    <h2>✈ EASY FLIGHT BOOKING</h2>
+    <p>Enter your travel details to search flights.</p>
+
+    <input type="text" id="from" placeholder="From">
+    <input type="text" id="to" placeholder="To">
+    <br><br>
+
+    <button onclick="bookFlight()">Search Flights</button>
+</section>
+
+<section id="food">
+    <h2>🍕 BETTER FOODS</h2>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=500">
+        <h3>Italian Food</h3>
+        <p>Pizza and Pasta.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=500">
+        <h3>Japanese Food</h3>
+        <p>Sushi and Ramen.</p>
+    </div>
+</section>
+
+<section id="spots">
+    <h2>📸 BEST SPOTS TO VIEW</h2>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=500">
+        <h3>Sunrise</h3>
+        <p>Best time: 5:30 AM - 7:00 AM</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1472120435266-53107fd0c44a?w=500">
+        <h3>Sunset</h3>
+        <p>Best time: 4:30 PM - 6:30 PM</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=500">
+        <h3>Waterfalls</h3>
+        <p>Best time: Morning hours.</p>
+    </div>
+</section>
+
+<footer>
+    <h2>🌍 WANDERVERSE</h2>
+    <p>Your World, Your Journey!</p>
+    <p>© 2026 Wanderverse</p>
+</footer>
+
+<script>
+function bookFlight() {
+    var from = document.getElementById("from").value;
+    var to = document.getElementById("to").value;
+
+    if(from == "" || to == "") {
+        alert("Please enter both places!");
+    }
+    else {
+        window.open(
+            "https://www.google.com/travel/flights?q=Flights%20from%20"
+            + encodeURIComponent(from) + "%20to%20"
+            + encodeURIComponent(to),
+            "_blank"
+        );
+    }
+}
+</script>
+
+</body>
+</html>
+
